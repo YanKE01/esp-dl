@@ -23,3 +23,5 @@ test_apps/esp-dl/models/*/**/*.json
 
 .DS_Store
 docs/_build/
+
+dist/
